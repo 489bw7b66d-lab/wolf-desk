@@ -19,9 +19,9 @@
     777.3552255292756,
     932.9778382939134
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "stop",
+   "r": -1,
+   "doneAt": 1796029199999,
    "events": [
     "Key-Level",
     "Order Block"
@@ -1589,6 +1589,24 @@
    "zoneH": 0,
    "mfe": 0.33,
    "mae": 0.78,
+   "eng": "obs"
+  },
+  {
+   "key": "XMR|long|1795703270970",
+   "id": 52,
+   "coin": "XMR",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1795703270970,
+   "status": "stop",
+   "r": -1,
+   "doneAt": 1796029199999,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 0.21,
+   "mae": 1,
    "eng": "obs"
   }
  ]
