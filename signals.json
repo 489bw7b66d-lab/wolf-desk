@@ -1,6 +1,36 @@
 {
  "signals": [
   {
+   "coin": "xyz:AMZN",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1796207271930,
+   "px": 261.4,
+   "zone": [
+    261.4,
+    261.4
+   ],
+   "stop": 243.9476086126558,
+   "tps": [
+    296.3047827746883,
+    313.75717416203247,
+    331.20956554937663,
+    366.11434832406496
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "Key-Level",
+    "Sweep",
+    "Order Block"
+   ],
+   "id": 53,
+   "eng": "obs"
+  },
+  {
    "coin": "XMR",
    "dir": "long",
    "style": "swing",
@@ -550,35 +580,6 @@
     "Sweep"
    ],
    "id": 34,
-   "eng": "obs"
-  },
-  {
-   "coin": "VVV",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1792815067200,
-   "px": 24.6686,
-   "zone": [
-    24.6686,
-    24.6686
-   ],
-   "stop": 19.49028662162428,
-   "tps": [
-    35.02522675675145,
-    40.20354013512717,
-    45.3818535135029,
-    55.73848027025434
-   ],
-   "status": "abgelaufen",
-   "r": -0.6819981221584073,
-   "doneAt": 1793693728595,
-   "events": [
-    "VWAP",
-    "Order Block"
-   ],
-   "id": 32,
    "eng": "obs"
   }
  ],
