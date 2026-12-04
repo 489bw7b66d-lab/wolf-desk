@@ -1,6 +1,35 @@
 {
  "signals": [
   {
+   "coin": "xyz:NATGAS",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1796372023640,
+   "px": 3.6541,
+   "zone": [
+    3.6541,
+    3.6541
+   ],
+   "stop": 3.3583422468638773,
+   "tps": [
+    4.245615506272245,
+    4.541373259408369,
+    4.837131012544491,
+    5.428646518816736
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "VWAP",
+    "Sweep"
+   ],
+   "id": 54,
+   "eng": "obs"
+  },
+  {
    "coin": "xyz:AMZN",
    "dir": "long",
    "style": "swing",
@@ -136,9 +165,9 @@
     1244.5649195680433,
     1324.3473793520648
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "abgelaufen",
+   "r": 0.5489928502902857,
+   "doneAt": 1796372023640,
    "events": [
     "VWAP",
     "Sweep"
@@ -551,35 +580,6 @@
     "Donchian"
    ],
    "id": 35,
-   "eng": "obs"
-  },
-  {
-   "coin": "kPEPE",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1792844320804,
-   "px": 0.004404,
-   "zone": [
-    0.004404,
-    0.004404
-   ],
-   "stop": 0.0037015648754917564,
-   "tps": [
-    0.005808870249016487,
-    0.0065113053735247305,
-    0.007213740498032974,
-    0.008618610747049463
-   ],
-   "status": "abgelaufen",
-   "r": 0.6335104616408995,
-   "doneAt": 1793723071557,
-   "events": [
-    "VWAP",
-    "Sweep"
-   ],
-   "id": 34,
    "eng": "obs"
   }
  ],
@@ -1608,6 +1608,24 @@
    "zoneH": 0,
    "mfe": 0.78,
    "mae": 0.54,
+   "eng": "obs"
+  },
+  {
+   "key": "xyz:COST|long|1795479210492",
+   "id": 49,
+   "coin": "xyz:COST",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1795479210492,
+   "status": "abgelaufen",
+   "r": 0.5489928502902857,
+   "doneAt": 1796372023640,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 0.56,
+   "mae": 0.65,
    "eng": "obs"
   },
   {
