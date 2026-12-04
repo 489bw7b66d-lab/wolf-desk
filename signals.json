@@ -107,9 +107,9 @@
     516.0407699092841,
     582.8611548639262
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "abgelaufen",
+   "r": 0.7207381405044468,
+   "doneAt": 1796428399745,
    "events": [
     "Key-Level",
     "VWAP"
@@ -1644,6 +1644,24 @@
    "zoneH": 0,
    "mfe": 1.07,
    "mae": 0.99,
+   "eng": "obs"
+  },
+  {
+   "key": "xyz:TSLA|long|1795552159463",
+   "id": 51,
+   "coin": "xyz:TSLA",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1795552159463,
+   "status": "abgelaufen",
+   "r": 0.7207381405044468,
+   "doneAt": 1796428399745,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 1.44,
+   "mae": 0.74,
    "eng": "obs"
   },
   {
