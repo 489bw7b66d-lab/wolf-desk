@@ -1,6 +1,35 @@
 {
  "signals": [
   {
+   "coin": "xyz:AAPL",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1796853451800,
+   "px": 350.93,
+   "zone": [
+    350.93,
+    350.93
+   ],
+   "stop": 337.86211573957047,
+   "tps": [
+    377.0657685208591,
+    390.1336527812886,
+    403.20153704171815,
+    429.33730556257717
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "VWAP",
+    "Order Block"
+   ],
+   "id": 55,
+   "eng": "obs"
+  },
+  {
    "coin": "xyz:NATGAS",
    "dir": "long",
    "style": "swing",
@@ -551,35 +580,6 @@
     "Donchian"
    ],
    "id": 36,
-   "eng": "obs"
-  },
-  {
-   "coin": "HYPE",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1793320370378,
-   "px": 89.3994,
-   "zone": [
-    89.3994,
-    89.3994
-   ],
-   "stop": 79.3667191997884,
-   "tps": [
-    109.46476160042317,
-    119.49744240063477,
-    129.53012320084636,
-    149.59548480126955
-   ],
-   "status": "stop",
-   "r": -1,
-   "doneAt": 1793894399999,
-   "events": [
-    "VWAP",
-    "Donchian"
-   ],
-   "id": 35,
    "eng": "obs"
   }
  ],
