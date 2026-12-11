@@ -1,6 +1,35 @@
 {
  "signals": [
   {
+   "coin": "VVV",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797018983623,
+   "px": 22.168,
+   "zone": [
+    22.168,
+    22.168
+   ],
+   "stop": 16.52999376638144,
+   "tps": [
+    33.444012467237116,
+    39.08201870085568,
+    44.72002493447424,
+    55.996037401711355
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "Key-Level",
+    "VWAP"
+   ],
+   "id": 56,
+   "eng": "obs"
+  },
+  {
    "coin": "xyz:AAPL",
    "dir": "long",
    "style": "swing",
@@ -550,36 +579,6 @@
     "Sweep"
    ],
    "id": 37,
-   "eng": "obs"
-  },
-  {
-   "coin": "TRX",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1793366386437,
-   "px": 0.33477,
-   "zone": [
-    0.33477,
-    0.33477
-   ],
-   "stop": 0.3229360736611671,
-   "tps": [
-    0.3584378526776658,
-    0.3702717790164987,
-    0.3821057053553316,
-    0.4057735580329974
-   ],
-   "status": "stop",
-   "r": -1,
-   "doneAt": 1793411999999,
-   "events": [
-    "Key-Level",
-    "VWAP",
-    "Donchian"
-   ],
-   "id": 36,
    "eng": "obs"
   }
  ],
