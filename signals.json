@@ -1,6 +1,35 @@
 {
  "signals": [
   {
+   "coin": "xyz:NATGAS",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797071074474,
+   "px": 3.365,
+   "zone": [
+    3.365,
+    3.365
+   ],
+   "stop": 3.067372997648422,
+   "tps": [
+    3.9602540047031574,
+    4.257881007054736,
+    4.5555080094063145,
+    5.150762014109471
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "VWAP",
+    "Order Block"
+   ],
+   "id": 57,
+   "eng": "obs"
+  },
+  {
    "coin": "VVV",
    "dir": "long",
    "style": "swing",
@@ -550,35 +579,6 @@
     "Sweep"
    ],
    "id": 38,
-   "eng": "obs"
-  },
-  {
-   "coin": "ENA",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1793645497548,
-   "px": 0.170081,
-   "zone": [
-    0.170081,
-    0.170081
-   ],
-   "stop": 0.1272246441067561,
-   "tps": [
-    0.25579371178648785,
-    0.2986500676797318,
-    0.34150642357297567,
-    0.42721913535946354
-   ],
-   "status": "abgelaufen",
-   "r": -0.7005028629775002,
-   "doneAt": 1794527280378,
-   "events": [
-    "Key-Level",
-    "Sweep"
-   ],
-   "id": 37,
    "eng": "obs"
   }
  ],
