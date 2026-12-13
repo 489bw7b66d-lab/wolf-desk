@@ -135,9 +135,9 @@
     331.20956554937663,
     366.11434832406496
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "abgelaufen",
+   "r": -0.4572439285189761,
+   "doneAt": 1797127737790,
    "events": [
     "Key-Level",
     "Sweep",
@@ -1679,6 +1679,24 @@
    "zoneH": 0,
    "mfe": 0.21,
    "mae": 1,
+   "eng": "obs"
+  },
+  {
+   "key": "xyz:AMZN|long|1796207271930",
+   "id": 53,
+   "coin": "xyz:AMZN",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1796207271930,
+   "status": "abgelaufen",
+   "r": -0.4572439285189761,
+   "doneAt": 1797127737790,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 0.5,
+   "mae": 0.82,
    "eng": "obs"
   },
   {
