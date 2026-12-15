@@ -1,6 +1,36 @@
 {
  "signals": [
   {
+   "coin": "xyz:NET",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797298278544,
+   "px": 323.7,
+   "zone": [
+    323.7,
+    323.7
+   ],
+   "stop": 276.28440784095545,
+   "tps": [
+    418.53118431808906,
+    465.94677647713365,
+    513.3623686361782,
+    608.1935529542673
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "Key-Level",
+    "Sweep",
+    "Order Block"
+   ],
+   "id": 58,
+   "eng": "obs"
+  },
+  {
    "coin": "xyz:NATGAS",
    "dir": "long",
    "style": "swing",
@@ -77,9 +107,9 @@
     403.20153704171815,
     429.33730556257717
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "stop",
+   "r": -1,
+   "doneAt": 1797260399999,
    "events": [
     "VWAP",
     "Order Block"
@@ -550,35 +580,6 @@
     "VWAP"
    ],
    "id": 39,
-   "eng": "obs"
-  },
-  {
-   "coin": "BTC",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1793780940388,
-   "px": 78356,
-   "zone": [
-    78356,
-    78356
-   ],
-   "stop": 74422.8500886204,
-   "tps": [
-    86222.2998227592,
-    90155.44973413882,
-    94088.59964551842,
-    101954.89946827764
-   ],
-   "status": "stop",
-   "r": -1,
-   "doneAt": 1794175199999,
-   "events": [
-    "Key-Level",
-    "Sweep"
-   ],
-   "id": 38,
    "eng": "obs"
   }
  ],
@@ -1714,6 +1715,24 @@
    "sf": "mittel",
    "zoneH": 0,
    "mfe": 0.02,
+   "mae": 1,
+   "eng": "obs"
+  },
+  {
+   "key": "xyz:AAPL|long|1796853451800",
+   "id": 55,
+   "coin": "xyz:AAPL",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1796853451800,
+   "status": "stop",
+   "r": -1,
+   "doneAt": 1797260399999,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 0.14,
    "mae": 1,
    "eng": "obs"
   }
