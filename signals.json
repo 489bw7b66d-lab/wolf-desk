@@ -78,9 +78,9 @@
     44.72002493447424,
     55.996037401711355
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "abgelaufen",
+   "r": 1.2358978885924061,
+   "doneAt": 1797896113507,
    "events": [
     "Key-Level",
     "VWAP"
@@ -1734,6 +1734,24 @@
    "zoneH": 0,
    "mfe": 0.14,
    "mae": 1,
+   "eng": "obs"
+  },
+  {
+   "key": "VVV|long|1797018983623",
+   "id": 56,
+   "coin": "VVV",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797018983623,
+   "status": "abgelaufen",
+   "r": 1.2358978885924061,
+   "doneAt": 1797896113507,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 1.86,
+   "mae": 0.31,
    "eng": "obs"
   },
   {
