@@ -49,9 +49,9 @@
     4.5555080094063145,
     5.150762014109471
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "stop",
+   "r": -1,
+   "doneAt": 1797836399999,
    "events": [
     "VWAP",
     "Order Block"
@@ -1733,6 +1733,24 @@
    "sf": "mittel",
    "zoneH": 0,
    "mfe": 0.14,
+   "mae": 1,
+   "eng": "obs"
+  },
+  {
+   "key": "xyz:NATGAS|long|1797071074474",
+   "id": 57,
+   "coin": "xyz:NATGAS",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797071074474,
+   "status": "stop",
+   "r": -1,
+   "doneAt": 1797836399999,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 0.27,
    "mae": 1,
    "eng": "obs"
   }
