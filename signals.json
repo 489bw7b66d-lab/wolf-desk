@@ -1,6 +1,64 @@
 {
  "signals": [
   {
+   "coin": "INIT",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797939585580,
+   "px": 0.15812,
+   "zone": [
+    0.15812,
+    0.15812
+   ],
+   "stop": 0.046090434209614964,
+   "tps": [
+    0.3821791315807701,
+    0.49420869737115514,
+    0.6062382631615402,
+    0.8302973947423103
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "VWAP",
+    "Sweep"
+   ],
+   "id": 60,
+   "eng": "obs"
+  },
+  {
+   "coin": "xyz:SPCX",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797939585580,
+   "px": 151.66,
+   "zone": [
+    151.66,
+    151.66
+   ],
+   "stop": 139.96921615451006,
+   "tps": [
+    175.0415676909799,
+    186.73235153646982,
+    198.42313538195978,
+    221.80470307293967
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "Key-Level",
+    "VWAP"
+   ],
+   "id": 61,
+   "eng": "obs"
+  },
+  {
    "coin": "xyz:TSLA",
    "dir": "long",
    "style": "swing",
@@ -522,64 +580,6 @@
     "Order Block"
    ],
    "id": 42,
-   "eng": "obs"
-  },
-  {
-   "coin": "xyz:TSLA",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1794341406811,
-   "px": 377.54,
-   "zone": [
-    377.54,
-    377.54
-   ],
-   "stop": 345.9600003059654,
-   "tps": [
-    440.6999993880692,
-    472.2799990821038,
-    503.8599987761384,
-    567.0199981642077
-   ],
-   "status": "stop",
-   "r": -1,
-   "doneAt": 1795208399999,
-   "events": [
-    "Key-Level",
-    "VWAP"
-   ],
-   "id": 41,
-   "eng": "obs"
-  },
-  {
-   "coin": "XMR",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1794284849972,
-   "px": 575,
-   "zone": [
-    575,
-    575
-   ],
-   "stop": 514.8800318812706,
-   "tps": [
-    695.2399362374589,
-    755.3599043561883,
-    815.4798724749178,
-    935.7198087123766
-   ],
-   "status": "stop",
-   "r": -1,
-   "doneAt": 1794545999999,
-   "events": [
-    "VWAP",
-    "Sweep"
-   ],
-   "id": 40,
    "eng": "obs"
   }
  ],
