@@ -1,6 +1,35 @@
 {
  "signals": [
   {
+   "coin": "xyz:TSLA",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797912827280,
+   "px": 390.31,
+   "zone": [
+    390.31,
+    390.31
+   ],
+   "stop": 361.6140975694218,
+   "tps": [
+    447.7018048611564,
+    476.3977072917346,
+    505.0936097223128,
+    562.4854145834693
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "VWAP",
+    "Order Block"
+   ],
+   "id": 59,
+   "eng": "obs"
+  },
+  {
    "coin": "xyz:NET",
    "dir": "long",
    "style": "swing",
@@ -551,35 +580,6 @@
     "Sweep"
    ],
    "id": 40,
-   "eng": "obs"
-  },
-  {
-   "coin": "xyz:AAPL",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1793987255763,
-   "px": 344.05,
-   "zone": [
-    344.05,
-    344.05
-   ],
-   "stop": 326.6673915387712,
-   "tps": [
-    378.8152169224576,
-    396.1978253836864,
-    413.5804338449152,
-    448.3456507673728
-   ],
-   "status": "abgelaufen",
-   "r": 0.45045023118736605,
-   "doneAt": 1794854121784,
-   "events": [
-    "Key-Level",
-    "VWAP"
-   ],
-   "id": 39,
    "eng": "obs"
   }
  ],
