@@ -1,6 +1,35 @@
 {
  "signals": [
   {
+   "coin": "xyz:AMZN",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797996492620,
+   "px": 272.07,
+   "zone": [
+    272.07,
+    272.07
+   ],
+   "stop": 259.2006985151321,
+   "tps": [
+    297.8086029697357,
+    310.6779044546036,
+    323.5472059394715,
+    349.2858089092073
+   ],
+   "status": "offen",
+   "r": null,
+   "doneAt": null,
+   "events": [
+    "Order Block",
+    "Donchian"
+   ],
+   "id": 62,
+   "eng": "obs"
+  },
+  {
    "coin": "INIT",
    "dir": "long",
    "style": "swing",
@@ -551,35 +580,6 @@
     "Donchian"
    ],
    "id": 43,
-   "eng": "obs"
-  },
-  {
-   "coin": "INIT",
-   "dir": "long",
-   "style": "swing",
-   "score": null,
-   "seal": false,
-   "at": 1794357542557,
-   "px": 0.20813,
-   "zone": [
-    0.20813,
-    0.20813
-   ],
-   "stop": 0.1367080705647009,
-   "tps": [
-    0.35097385887059823,
-    0.4223957883058973,
-    0.4938177177411964,
-    0.6366615766117947
-   ],
-   "status": "stop",
-   "r": -1,
-   "doneAt": 1794423599999,
-   "events": [
-    "VWAP",
-    "Order Block"
-   ],
-   "id": 42,
    "eng": "obs"
   }
  ],
