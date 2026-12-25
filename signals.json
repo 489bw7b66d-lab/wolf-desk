@@ -135,9 +135,9 @@
     513.3623686361782,
     608.1935529542673
    ],
-   "status": "offen",
-   "r": null,
-   "doneAt": null,
+   "status": "abgelaufen",
+   "r": 1.5619334617098743,
+   "doneAt": 1798163371869,
    "events": [
     "Key-Level",
     "Sweep",
@@ -1770,6 +1770,24 @@
    "zoneH": 0,
    "mfe": 0.27,
    "mae": 1,
+   "eng": "obs"
+  },
+  {
+   "key": "xyz:NET|long|1797298278544",
+   "id": 58,
+   "coin": "xyz:NET",
+   "dir": "long",
+   "style": "swing",
+   "score": null,
+   "seal": false,
+   "at": 1797298278544,
+   "status": "abgelaufen",
+   "r": 1.5619334617098743,
+   "doneAt": 1798163371869,
+   "sf": "mittel",
+   "zoneH": 0,
+   "mfe": 1.62,
+   "mae": 0.21,
    "eng": "obs"
   }
  ]
